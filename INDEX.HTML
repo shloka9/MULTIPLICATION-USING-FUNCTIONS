@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Multiplication using Functions</title>
+</head>
+
+<body>
+    <h2>Activity: Multiplication using Function</h2>
+    <p>This page multiplies two numbers using a function. One number is given, and if the second number is missing, it
+        will be set to 5 by default.</p>
+
+    <!-- Button to call function with only one parameter -->
+    <button onclick="multiply(4)">Click Me!</button>
+
+    <!-- Paragraph to show the result -->
+    <p id="result"></p>
+
+    <!-- Script block -->
+    <script>
+        function multiply(a, b) {
+            // Check if b is undefined
+            if (b === undefined) {
+                alert("The value of b is undefined. Setting b = 5");
+                b = 5;
+            }
+
+            // Multiply
+            var result = a * b;
+
+            // Show result in <p>
+            document.getElementById("result").innerHTML = "Result: " + result;
+        }
+    </script>
+</body>
+
+</html>
